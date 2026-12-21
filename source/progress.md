@@ -1,16 +1,16 @@
 # Sync Progress
 
 - **Timezone**: `America/Los_Angeles`
-- **Last Sync Timestamp**: `2026-12-19 04:13:00 PST` (`2026-12-19T12:13:00Z`)
+- **Last Sync Timestamp**: `2026-12-21 11:00:09 PST` (`2026-12-21T19:00:09Z`)
 
 ## 1. `router-for-me/CLIProxyAPI`
 
 - **Issues**:
-  - **Highest created Issue**: `#9173` — `[Bug][Codex] /v1/chat/completions ignores the canonical X-Session-Id session for prompt_cache_key → 0% upstream cache hit for header-only clients` — `2026-12-18 23:20:45 PST` (`2026-12-19T07:20:45Z`) — https://github.com/router-for-me/CLIProxyAPI/issues/9173
-  - **Latest Issue comment**: `#9173` comment `7865386255` by `philly55T-hash` — `2026-12-19 02:27:32 PST` (`2026-12-19T10:27:32Z`) — https://github.com/router-for-me/CLIProxyAPI/issues/9173#issuecomment-7865386255
+  - **Highest created Issue**: `#9243` — `perf(codex): Reduce peak memory while the original and serialized Responses request bodies coexist` — `2026-12-21 07:23:27 PST` (`2026-12-21T15:23:27Z`) — https://github.com/router-for-me/CLIProxyAPI/issues/9243
+  - **Latest Issue comment**: `#9242` comment `7917207413` by `qihang518887` — `2026-12-21 07:27:09 PST` (`2026-12-21T15:27:09Z`) — https://github.com/router-for-me/CLIProxyAPI/issues/9242#issuecomment-7917207413
 - **Discussions**:
-  - **Highest created Discussion**: `#9112` — `opencode-models-discovery v2.5.0: Auto-discover CLIProxyAPI models & Codex reasoning efforts in OpenCode | OpenCode 自动发现 CLIProxyAPI 模型与推理档位` — `2026-12-15 18:31:22 PST` (`2026-12-16T02:31:22Z`) — https://github.com/router-for-me/CLIProxyAPI/discussions/9112
-  - **Latest Discussion activity**: `#5908` reply `20522452` — `2026-12-18 09:18:13 PST` (`2026-12-18T17:18:13Z`) — https://github.com/router-for-me/CLIProxyAPI/discussions/5908#discussioncomment-20522452
+  - **Highest created Discussion**: `#9226` — `Protocol-neutral upstream response-header allowlist (replacing denylist)` — `2026-12-20 17:46:27 PST` (`2026-12-21T01:46:27Z`) — https://github.com/router-for-me/CLIProxyAPI/discussions/9226
+  - **Latest Discussion activity**: `#9225` comment `20582805` — `2026-12-20 19:26:23 PST` (`2026-12-21T03:26:23Z`) — https://github.com/router-for-me/CLIProxyAPI/discussions/9225#discussioncomment-20582805
 
 ## 2. `Mag1cFall/Antigravity2API`
 
@@ -26,17 +26,17 @@
 ## 3. `can1357/oh-my-pi` (OMP)
 
 - **Issues**:
-  - **Highest created Issue**: `#23483` — `google-ai-ultra: HTTP 403 account verification prompt is replaced by an Ultra upgrade message` — `2026-12-19 04:00:50 PST` (`2026-12-19T12:00:50Z`) — https://github.com/can1357/oh-my-pi/issues/23483
-  - **Latest Issue comment**: `#23483` comment `7866807170` by `roboomp` — `2026-12-19 04:10:49 PST` (`2026-12-19T12:10:49Z`) — https://github.com/can1357/oh-my-pi/issues/23483#issuecomment-7866807170
+  - **Highest created Issue**: `#23815` — `browser-relay install aborts on EPERM for a browser that is not installed (Brave)` — `2026-12-21 10:45:18 PST` (`2026-12-21T18:45:18Z`) — https://github.com/can1357/oh-my-pi/issues/23815
+  - **Latest Issue comment**: `#23815` comment `7922975623` by `roboomp` — `2026-12-21 10:50:46 PST` (`2026-12-21T18:50:46Z`) — https://github.com/can1357/oh-my-pi/issues/23815#issuecomment-7922975623
 - **Discussions**:
   - **Highest created Discussion**: `#23442` — `How can an RPC client distinguish provider-reported model and effort from requested values on each retry?` — `2026-12-18 21:56:26 PST` (`2026-12-19T05:56:26Z`) — https://github.com/can1357/oh-my-pi/discussions/23442
-  - **Latest Discussion activity**: `#23442` comment `20537443` — `2026-12-18 22:43:29 PST` (`2026-12-19T06:43:29Z`) — https://github.com/can1357/oh-my-pi/discussions/23442#discussioncomment-20537443
+  - **Latest Discussion activity**: `#10009` comment `20562595` — `2026-12-20 00:09:02 PST` (`2026-12-20T08:09:02Z`) — https://github.com/can1357/oh-my-pi/discussions/10009#discussioncomment-20562595
 
 ## 4. `Stravia-AI/StraviaPlatform`
 
 - **Branches**:
-  - `dev`: `06c881c6f05894e7ff28da5594bfcf6ba76dbfbc` — `🐛 fix(webui): 统一流量趋势和项目用量的 Token 总数` — `2026-12-19 03:41:00 PST` (`2026-12-19T11:41:00Z`) — https://github.com/Stravia-AI/StraviaPlatform/commit/06c881c6f05894e7ff28da5594bfcf6ba76dbfbc
-  - `main`: `6ad98ce8a10c41672f97e6a6b85eb6899cb60611` — `🐛 fix(test): 对齐 400 MiB 上传子进程超时并延后拖拽用例的 CPU 降速` — `2026-12-18 18:44:03 PST` (`2026-12-19T02:44:03Z`) — https://github.com/Stravia-AI/StraviaPlatform/commit/6ad98ce8a10c41672f97e6a6b85eb6899cb60611
+  - `dev`: `63392f5001d1123be09b162104d7bef132392335` — `🔧 chore(release): 同步 0.8.4 正式版版本号` — `2026-12-21 07:08:48 PST` (`2026-12-21T15:08:48Z`) — https://github.com/Stravia-AI/StraviaPlatform/commit/63392f5001d1123be09b162104d7bef132392335
+  - `main`: `9e0345a15dfd89aa7d9cf51d54b01c978ce02a1a` — `🔧 chore(release): 合入 dev 并发布 0.8.4 正式版` — `2026-12-21 07:09:18 PST` (`2026-12-21T15:09:18Z`) — https://github.com/Stravia-AI/StraviaPlatform/commit/9e0345a15dfd89aa7d9cf51d54b01c978ce02a1a
 - **Issues**:
   - **Highest created Issue**: `#8` — `[Feature Request] 为 Antigravity 插件的 Google AI Ultra (OpenCode) 通道接入账户级额度查询端点` — `2026-12-12 08:34:47 PST` (`2026-12-12T16:34:47Z`) — https://github.com/Stravia-AI/StraviaPlatform/issues/8
   - **Latest Issue comment**: `#8` comment `7797933401` by `Chikage0o0` — `2026-12-16 22:56:58 PST` (`2026-12-17T06:56:58Z`) — https://github.com/Stravia-AI/StraviaPlatform/issues/8#issuecomment-7797933401
